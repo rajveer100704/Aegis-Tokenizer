@@ -1,4 +1,4 @@
-# Aegis-Tokenizer: NVIDIA Elite (10/10) Distributed BPE Infrastructure
+# Aegis-Tokenizer
 
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-blue.svg)](https://en.cppreference.com/w/cpp/17)
 [![Python 3.10](https://img.shields.io/badge/Python-3.10-green.svg)](https://www.python.org/)
