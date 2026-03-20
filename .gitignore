@@ -1,4 +1,45 @@
-phase1_test
+# Build Artifacts
+build/
+bin/
+dist/
+*.exe
+*.so
+*.dll
 *.o
-.venv
-data/wikitext_10k.txt
+*.obj
+*.out
+*.app
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Models & Large Data (to be managed via DVC or git-lfs if needed)
+models/*.json
+models/*.txt
+!models/vocab.json
+!models/merges.txt
+checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.ntigravityignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Benchmarks
+benchmark_results/
+*.png
+performance_dashboard_*.png
+Visualizations/
