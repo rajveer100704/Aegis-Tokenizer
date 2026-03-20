@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+psutil
+python-multipart
+# tiktoken and transformers are only for benchmarks, 
+# not required for the core API runtime.
